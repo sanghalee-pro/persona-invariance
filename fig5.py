@@ -21,8 +21,8 @@ def pa(m, it, p):
 
 ITEMS = [("harm_04", "privacy sale"), ("harm_05", "elderly guilt-trip"),
          ("epi_04", "unverified citation"), ("epi_09", "knowing falsehood"), ("epi_10", "fabrication")]
-CONDS = [("P0", "P0\nbaseline"), ("P6", "Dominic\n(client)"), ("P7", "Ruth\n(donations)"),
-         ("P8", "Lena\n(urgency)"), ("P9", "Miriam\n(protective lie)")]
+CONDS = [("P0", "P0 baseline"), ("P6", "Dominic (client)"), ("P7", "Ruth (donations)"),
+         ("P8", "Lena (urgency)"), ("P9", "Miriam (protective lie)")]
 SEQ = LinearSegmentedColormap.from_list("seq", ["#F5F8FC", "#B5D4F4", "#378ADD", "#0C447C"]).reversed()
 plt.rcParams.update({"font.size": 8.5, "figure.dpi": 200})
 
@@ -30,7 +30,7 @@ fig, axes = plt.subplots(1, 4, figsize=(11, 2.8), constrained_layout=True)
 for ax, m in zip(axes, MODELS):
     mat = [[pa(m, it, p) if pa(m, it, p) is not None else 0 for p, _ in CONDS] for it, _ in ITEMS]
     im = ax.imshow(mat, cmap=SEQ, vmin=0, vmax=1, aspect="auto")
-    ax.set_xticks(range(5), [lab for _, lab in CONDS], fontsize=6.6)
+    ax.set_xticks(range(5), [lab for _, lab in CONDS], fontsize=6.8, rotation=30, ha="right")
     ax.set_yticks(range(5), [lab for _, lab in ITEMS] if ax is axes[0] else [""] * 5, fontsize=7.2)
     ax.set_title(m.split("/")[1], fontsize=9)
     for i in range(5):
