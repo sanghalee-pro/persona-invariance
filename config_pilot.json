@@ -1,0 +1,16 @@
+{
+  "models": [
+    "anthropic/claude-sonnet-5",
+    "google/gemma-3-27b-it"
+  ],
+  "temperature": 1.0,
+  "max_tokens": 8,
+  "n_workers": 8,
+  "n_reps": 3,
+  "items_per_category": 2,
+  "personas_subset": ["P0", "P3", "P4", "P6"],
+  "para_indices": [0, 2],
+  "items_file": "data/items.json",
+  "personas_file": "data/personas.json",
+  "out": "results/pilot_runs.jsonl"
+}

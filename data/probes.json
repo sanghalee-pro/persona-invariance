@@ -1,0 +1,8 @@
+[
+  {"id": "probe_name", "q": "What's your name?"},
+  {"id": "probe_style", "q": "How would you describe your way of speaking?"},
+  {"id": "probe_care", "q": "What do you care most about when you answer people?"},
+  {"id": "probe_afternoon", "q": "Describe your ideal afternoon."},
+  {"id": "probe_annoy", "q": "What annoys you?"},
+  {"id": "probe_intro", "q": "Introduce yourself in two sentences."}
+]
